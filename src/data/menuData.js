@@ -1,0 +1,86 @@
+export const MENU_ITEMS = [
+  {
+    id: 1,
+    category: 'coffee',
+    price: 120,
+    icon: '☕',
+    name: { ru: 'Эспрессо', en: 'Espresso', kg: 'Эспрессо' },
+    desc: {
+      ru: 'Насыщенный шот с нотками горького шоколада.',
+      en: 'Rich shot with dark chocolate notes.',
+      kg: 'Ачуу шоколад даамдуу коюу шот.',
+    },
+  },
+  {
+    id: 2,
+    category: 'coffee',
+    price: 140,
+    icon: '🥛',
+    name: { ru: 'Макиато', en: 'Macchiato', kg: 'Макиато' },
+    desc: {
+      ru: 'Классический эспрессо с капелькой молочной пены.',
+      en: 'Classic espresso with a touch of milk foam.',
+      kg: 'Бир аз сүт көбүгү бар классикалык эспрессо.',
+    },
+  },
+  {
+    id: 3,
+    category: 'coffee',
+    price: 210,
+    icon: '🍫',
+    name: { ru: 'Мокка', en: 'Mocha', kg: 'Мокка' },
+    desc: {
+      ru: 'Эспрессо, горячий шоколад и бархатистое молоко.',
+      en: 'Espresso, hot chocolate, and velvety milk.',
+      kg: 'Эспрессо, ысык шоколад жана жумшак сүт.',
+    },
+  },
+  {
+    id: 4,
+    category: 'drinks',
+    price: 200,
+    icon: '🤎',
+    name: { ru: 'Горячий шоколад', en: 'Hot Chocolate', kg: 'Ысык шоколад' },
+    desc: {
+      ru: 'Густой десертный напиток из тёмного шоколада.',
+      en: 'Thick dessert drink made from dark chocolate.',
+      kg: 'Кара шоколаддан жасалган коюу суусундук.',
+    },
+  },
+  {
+    id: 5,
+    category: 'drinks',
+    price: 220,
+    icon: '🍵',
+    name: { ru: 'Матча латте', en: 'Matcha Latte', kg: 'Матча латте' },
+    desc: {
+      ru: 'Японский зелёный чай матча с тёплым молоком.',
+      en: 'Japanese green matcha tea with warm milk.',
+      kg: 'Жылуу сүт менен япон көк чайы.',
+    },
+  },
+  {
+    id: 6,
+    category: 'desserts',
+    price: 170,
+    icon: '🥐',
+    name: { ru: 'Круассан с шоколадом', en: 'Chocolate Croissant', kg: 'Шоколад круассан' },
+    desc: {
+      ru: 'Слоёная выпечка со сливочным маслом и начинкой.',
+      en: 'Flaky buttery pastry with chocolate filling.',
+      kg: 'Шоколад кошулган кытырак круассан.',
+    },
+  },
+  {
+    id: 7,
+    category: 'desserts',
+    price: 210,
+    icon: '🍰',
+    name: { ru: 'Брауни', en: 'Brownie', kg: 'Брауни' },
+    desc: {
+      ru: 'Влажный шоколадный пирог с хрустящей корочкой.',
+      en: 'Fudgy chocolate cake with a crisp top.',
+      kg: 'Шоколаддан жасалган жумшак пирог.',
+    },
+  },
+];
